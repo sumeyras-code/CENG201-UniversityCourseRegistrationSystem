@@ -1,0 +1,9 @@
+Task 1 - Student list
+Added 5 students.
+Remove 1003: true
+Find 1004: ID: 1004, Name: Elif Yilar, Department: Physics, GPA: 3.60, Credits: 78
+Final list (4)
+ID: 1001, Name: Sümeyra Şanlı, Department: Computer Engineering, GPA: 3.25, Credits: 48
+ID: 1002, Name: Ece Saklıbahçe, Department: Computer Engineering, GPA: 3.85, Credits: 96
+ID: 1004, Name: Elif Yilar, Department: Physics, GPA: 3.60, Credits: 78
+ID: 1005, Name: Arda Kaplan, Department: Computer Engineering, GPA: 3.10, Credits: 60

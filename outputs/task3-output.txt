@@ -1,0 +1,9 @@
+Task 3 - Course drop stack
+Pushed 5 drop records.
+Peek: Student 1005, course MATH201, dropped at 1800000004000
+Popped: Student 1005, course MATH201, dropped at 1800000004000
+Popped: Student 1004, course MATH201, dropped at 1800000003000
+Remaining stack (latest first)
+Student 1003, course MATH201, dropped at 1800000002000
+Student 1002, course MATH201, dropped at 1800000001000
+Student 1001, course MATH201, dropped at 1800000000000

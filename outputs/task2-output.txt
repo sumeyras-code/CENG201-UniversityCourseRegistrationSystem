@@ -1,0 +1,11 @@
+Task 2 - Registration queue
+Queued 8 requests.
+Dequeued: Student 1001, course CENG201, requested at 1800000000000
+Dequeued: Student 1002, course CENG201, requested at 1800000001000
+Dequeued: Student 1003, course CENG201, requested at 1800000002000
+Remaining queue (5)
+Student 1004, course CENG201, requested at 1800000003000
+Student 1005, course CENG201, requested at 1800000004000
+Student 1006, course CENG201, requested at 1800000005000
+Student 1007, course CENG201, requested at 1800000006000
+Student 1008, course CENG201, requested at 1800000007000
