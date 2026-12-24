@@ -1,0 +1,34 @@
+Task 4 - Integrated registration system
+Added 10 students, 5 requests, and 2 drop records.
+Processed: Deniz Kaya / CENG201
+Processed: Ece Aydin / CENG202
+Processed: Can Demir / CENG203
+Processed: Elif Yilmaz / CENG204
+Final system state
+Students (10)
+ID: 1001, Name: Deniz Kaya, Department: Computer Engineering, GPA: 3.25, Credits: 48
+ID: 1002, Name: Ece Aydin, Department: Computer Engineering, GPA: 3.85, Credits: 96
+ID: 1003, Name: Can Demir, Department: Mathematics, GPA: 2.95, Credits: 52
+ID: 1004, Name: Elif Yilmaz, Department: Physics, GPA: 3.60, Credits: 78
+ID: 1005, Name: Arda Aslan, Department: Computer Engineering, GPA: 3.10, Credits: 60
+ID: 1006, Name: Selin Ak, Department: Mathematics, GPA: 3.85, Credits: 56
+ID: 1007, Name: Bora Celik, Department: Physics, GPA: 2.70, Credits: 42
+ID: 1008, Name: Leyla Kurt, Department: Computer Engineering, GPA: 3.45, Credits: 63
+ID: 1009, Name: Mert Tas, Department: Mathematics, GPA: 3.95, Credits: 90
+ID: 1010, Name: Ada Gunes, Department: Physics, GPA: 3.05, Credits: 72
+Waiting requests (1)
+Student 1005, course CENG205, requested at 1800000004000
+Drop history (latest first)
+Student 1010, course MATH201, dropped at 1800000006000
+Student 1009, course PHYS101, dropped at 1800000005000
+Students by GPA (highest first)
+ID: 1009, Name: Mert Tas, Department: Mathematics, GPA: 3.95, Credits: 90
+ID: 1002, Name: Ece Aydin, Department: Computer Engineering, GPA: 3.85, Credits: 96
+ID: 1006, Name: Selin Ak, Department: Mathematics, GPA: 3.85, Credits: 56
+ID: 1004, Name: Elif Yilmaz, Department: Physics, GPA: 3.60, Credits: 78
+ID: 1008, Name: Leyla Kurt, Department: Computer Engineering, GPA: 3.45, Credits: 63
+ID: 1001, Name: Deniz Kaya, Department: Computer Engineering, GPA: 3.25, Credits: 48
+ID: 1005, Name: Arda Aslan, Department: Computer Engineering, GPA: 3.10, Credits: 60
+ID: 1010, Name: Ada Gunes, Department: Physics, GPA: 3.05, Credits: 72
+ID: 1003, Name: Can Demir, Department: Mathematics, GPA: 2.95, Credits: 52
+ID: 1007, Name: Bora Celik, Department: Physics, GPA: 2.70, Credits: 42
